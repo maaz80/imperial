@@ -29,7 +29,7 @@ export default function Home() {
 
       <Navbar />
 
-      <div className="relative z-10 h-full flex items-center justify-center pt-30">
+      <div className="relative z-10 h-full flex items-center justify-center pt-18 md:pt-30">
         {/* Content */}
         <div className="relative z-10 max-w-7xl mx-auto w-full px-6 lg:px-10">
           <div className="max-w-3xl">
